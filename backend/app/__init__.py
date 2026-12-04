@@ -1,0 +1,1 @@
+"""LexForge backend application package."""
